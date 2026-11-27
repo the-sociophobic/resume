@@ -1,0 +1,63 @@
+
+LEV VASILYEV
+
+Senior WebGL & 3D Web Engineer (Three.js / React / TypeScript)
+Email: lev.vasilyev.email@gmail.com | Telegram: @the_sociophobic | Phone: +7 (921) 740-6762
+Location: Remote (Global / CET-compatible) | LinkedIn: [Add Link] | Portfolio: [Add Link to Live 3D Demos]
+
+SUMMARY
+
+Senior Frontend & 3D Web Engineer with 8+ years of commercial web development experience, specializing in browser-based 3D engines, WebGL optimization, and interactive React/TypeScript architectures. Proven track record of building high-performance CAD-like floorplan editors, implementing Gaussian Splatting and custom GLSL shaders, and bridging the gap between engineering and 3D art pipelines (Blender/Photoshop). Experienced in leading distributed cross-functional teams in English.
+
+TECHNICAL SKILLS
+
+• 3D & Graphics: Three.js, React Three Fiber (R3F), WebGL, GLSL (Custom Shaders), Gaussian Splatting, LOD/Mipmapping, Procedural Geometry, Blender, Autodesk Maya, 3ds Max, Unreal Engine, Photoshop.
+• Frontend: TypeScript, JavaScript (ES6+), React, Next.js, MobX, Redux, HTML5/CSS3, Core Web Vitals Optimization.
+• Backend & Tools: Node.js, Nest.js, Express.js, PostgreSQL, MongoDB, Git, Python, Unix Shell, Telegram Bot API / Mini Apps, Headless CMS (Contentful).
+• Leadership & Product: Technical Leadership, Agile/Async Team Management, Code Review, UX Optimization, Mentoring.
+• Languages: English (Upper-Intermediate / Fluent working proficiency), German (Intermediate), Japanese (Intermediate), Russian (Native).
+
+EXPERIENCE
+
+Lead Frontend & WebGL Developer | Boskom
+October 2023 – Present
+Tech Stack: Three.js, WebGL, TypeScript, React, MobX, Blender, Photoshop
+• Engine Architecture: Architected and developed a browser-based 3D apartment floorplan editor from scratch using Three.js, WebGL, TypeScript, and React.
+• Sub-second Load Performance: Achieved full procedural generation and rendering of complex 3D apartment scenes in 0.5 seconds by optimizing geometry buffers and asset loading pipelines.
+• 60+ FPS Optimization: Engineered a multi-level background caching and pre-calculation system for user editing scenarios, ensuring instant switching between floor slices and native browser FPS without frame drops on heavy scenes.
+• 2D/3D Synchronization: Implemented algorithms for procedural 3D scene generation from 2D blueprints with real-time bi-directional synchronization during direct 3D manipulation.
+• 3D Art Pipeline & Leadership: Built a web-optimized 3D asset production pipeline from scratch; mentored and managed a team of 4 3D designers/interns while personally handling complex asset optimization in Blender and Photoshop.
+• Tech Lead Duties: Conducted code reviews, decomposed features for Junior/Middle developers, and acted as interim Team Lead.
+Frontend 3D / WebGL Developer | Fabric
+November 2023 – March 2024
+Tech Stack: React, React Three Fiber (Three.js), WebGL, GLSL, Gaussian Splatting, Redux
+• High-Density 3D Rendering: Developed a browser-based 3D engine for an AI-driven fashion aggregator capable of simultaneously rendering thousands of interactive product items.
+• Gaussian Splatting & Shaders: Integrated Gaussian Splatting for photorealistic asset rendering in the browser and authored custom GLSL shaders.
+• Graphics Optimization: Implemented Level of Detail (LOD) and texture mipmapping strategies to maintain stable frame rates across varying zoom levels and dynamic category filtering animations.
+• UI & State Integration: Built responsive React UI overlays and integrated Redux state management with AI-ranked backend product feeds.
+Full-stack Developer (Contract / Side Project) | maytry
+June 2024 – August 2025
+Tech Stack: React, Next.js, Node.js, PostgreSQL
+• End-to-End Delivery: Architected, developed, and launched a full-scale e-commerce platform from scratch in 3 months as a solo engineer, including database design, REST API, admin panel, and multi-parameter search.
+• Handover & Mentoring: Hired, onboarded, and mentored a replacement developer to ensure a seamless transition of product maintenance.
+IT Project Manager & Technical Lead (Web3) | Daoism Systems (Germany)
+November 2021 – February 2023
+Tech Stack: React.js, Nest.js, PostgreSQL, Solidity, Telegram Bot API, Contentful
+• Global Team Leadership: Managed a distributed international team of 11 specialists (Germany, Singapore, South Africa, Brazil, Russia) across Frontend, Backend, Smart Contracts, DevOps, and Design in an English-speaking async environment.
+• UX & Conversion Optimization: Redesigned the user flow for Ethereum smart-contract creation inside Telegram Mini Apps + MetaMask, reducing required user clicks by 40%.
+• Hands-on Engineering & Fundraising: Contributed to code reviews, PostgreSQL architecture, and frontend performance; pitched the product in English to investors, securing $80,000 USDT in funding.
+Tech Lead / Full-stack Web Developer | Tochka Dostupa
+February 2018 – February 2022
+Tech Stack: React, Node.js, MongoDB, HLS/m3u8, Contentful
+• Platform Engineering: Led the development and 24/7 high-load technical operations of web platforms and custom ticketing systems for 4 international arts festivals.
+• Interactive Media: Built interactive web-based performances featuring protected HLS/m3u8 audio streaming and custom real-time tooling.
+• Team Management: Managed and reviewed code for a team of junior developers while collaborating closely with international directors and designers across Europe and the US.
+Frontend / Full-stack Developer (Early Career) | Instateka & Wealthman
+October 2017 – April 2019
+Tech Stack: React.js, Node.js, Express.js, JavaScript
+• Developed interactive financial data visualization widgets, mortgage calculators, and high-converting landing pages with a strong focus on Core Web Vitals and UI micro-interactions.
+
+EDUCATION
+
+Peter the Great St. Petersburg Polytechnic University | 2017
+Institute of Applied Mathematics and Mechanics — Applied Mathematics and Computer Science
