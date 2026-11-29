@@ -1,0 +1,29 @@
+Онлайн-чаты
+- ChatGPT
+- DeepSeek
+
+Команда для управления VS Code с телефона
+- Remote Tunnels: Turn on Remote Tunnel Access
+
+Инсталляторы локальных нейронок (Model runtime)
+- Ollama
+- LM Studio Bionic (GUI для моделей)
+- Magnitude
+- MLX-LM (возможно то же самое что ниже)
+- oMLX
+
+Модели локальных нейронок
+- Qwen3-Coder
+- Qwen3.5-4B-3D-Coder
+- Qwen3.8 27B
+- gpt-oss 20B
+
+VS Code extensions
+VS Code Chat / autocomplete
+- Ollama
+- Continue
+VS Code Agent
+- Roo Code (Zoo Code)
+
+Docker Client
+VS Code Dev Containers Extension

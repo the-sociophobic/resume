@@ -1,0 +1,15 @@
+1. VS Code Левый Нижний угол стрелочки
+2. New Dev Container
+3. Выбрать конфигурацию Node .NET и тд
+4. После создания и подключения F1 Dev Containers: Open Folder in Container
+5. Выбрать текущую папку -> Add config to proj -> Node Typescript -> 26-trixie
+6. Добавить в репу папку /.devcontainer
+7. Импортировать настройки Zoo Code из .devcontainer/zoo-code-settings.json
+8. Включить Auto Approve в текстовом поле Zoo Code
+9. Ограничить память Ollama (терминал в обычной MacOS)
+```
+launchctl setenv OLLAMA_MAX_LOADED_MODELS 1
+launchctl setenv OLLAMA_NUM_PARALLEL 1
+launchctl setenv OLLAMA_CONTEXT_LENGTH 32768
+launchctl setenv OLLAMA_KV_CACHE_TYPE q8_0
+```
